@@ -1,0 +1,113 @@
+.container {
+  padding: 0px;
+  position: nonu;
+}
+.menu {
+  display: flex;
+  justify-content: space-between;
+}
+.catalog {
+  display: flex;
+  gap: 1rem;
+}
+.catalogimg img {
+  width: 30px;
+  height: 30px;
+  filter: blue;
+}
+.catalog h4 {
+  margin-top: 8px;
+  color: rgb(52, 144, 219);
+}
+.nav {
+  display: flex;
+  list-style-type: none;
+  color: rgb(52, 144, 219);
+  font-size: 20px;
+  margin-top: 10px;
+  gap: 4rem;
+}
+/* .menu {
+  display: flex;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1rem;
+}
+@media screen and (max-width: 500px) {
+  .menu {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+.nav {
+  display: flex;
+  grid-template-columns: repeat(1, 1fr);
+  gap: 1rem;
+}
+@media screen and (max-width: 500px) {
+  .nav {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+} */
+.heroimg img {
+  width: 99%;
+  height: 300px;
+  background-color: gray;
+  position: absolute;
+}
+.herobtn input {
+  position: relative;
+  width: 250px;
+  height: 30px;
+  margin-top: 145px;
+  margin-left: 435px;
+  background-color: white;
+  border: none;
+  padding: 5px;
+  color: blue;
+}
+.icondiv {
+  background-color: red;
+  position: absolute;
+  width: 70px;
+  height: 40px;
+  margin-left: 625px;
+  margin-top: -40px;
+  background-color: rgb(8, 119, 210);
+}
+.icondiv :hover {
+  background-color: #097070;
+}
+.iconimg img {
+  position: relative;
+  width: 20px;
+  height: 20px;
+  padding: 4px;
+  margin-top: 7px;
+  margin-left: 20px;
+  mix-blend-mode: hard-light;
+}
+.test{
+  height: 150px;
+  width: 100%;
+  background-color: red;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  margin-top: 115px;
+  color: #097070;
+}
+.test h2{
+  margin-top:50px;
+}
+.page{
+  display: flex;
+  justify-content: space-around;
+  gap: 1rem;
+  margin-right: 20px;
+}
+.one{
+  width: 20px;
+  height: 20px;
+  background-color: #097070;
+}
